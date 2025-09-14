@@ -1,0 +1,22 @@
+python run_V.py \
+  --task_name short_term_forecast \
+  --is_training 1 \
+  --model_id short_term_forecast_model \
+  --model TimesNet \
+  --data custom \
+  --features MS \
+  --seq_len 24 \
+  --label_len 24 \
+  --pred_len 24 \
+  --e_layers 2 \
+  --d_layers 1 \
+  --top_k 5 \
+  --enc_in 168 \
+  --dec_in 168 \
+  --c_out 1 \
+  --d_model 16 \
+  --d_ff 32 \
+  --learning_rate 0.0001 \
+  --train_epochs 10 \
+  --batch_size 32 \
+  --gpu 0
